@@ -1,0 +1,8 @@
+{
+  "installCommand": "bun install --no-optional --ignore-scripts",
+  "buildCommand": "bun run build",
+  "env": {
+    "NEXT_TELEMETRY_DISABLED": "1",
+    "BUN_INSTALL_IGNORE_SCRIPTS": "1"
+  }
+}
