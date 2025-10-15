@@ -7,8 +7,8 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { useToast } from '@/hooks/use-toast';
 import { StakingProvider } from '@/context/StakingContext';
 import { UserDataProvider } from '@/context/UserDataContext';
-import { KofiDataProvider } from '@/context/KofiDataContext';
-import { GoblinFiProvider } from '@/context/GoblinFiContext';
+// import { KofiDataProvider } from '@/context/KofiDataContext';
+// import { GoblinFiProvider } from '@/context/GoblinFiContext';
 // Internal constants
 import { NETWORK } from '@/constants';
 import { TooltipProvider } from '@radix-ui/react-tooltip';

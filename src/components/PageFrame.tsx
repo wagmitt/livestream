@@ -1,7 +1,7 @@
 'use client';
 
 import TopNavbar from '@/components/TopNavbar';
-import Ribbon from './Ribbon';
+// import Ribbon from './Ribbon';
 import { PageFrameProvider } from '@/context/PageFrameContext';
 
 type PageFrameProps = {

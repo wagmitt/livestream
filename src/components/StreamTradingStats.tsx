@@ -102,12 +102,6 @@ export default function StreamTradingStats() {
     }, 0);
   }, [positions, prices]);
 
-  const winRate = useMemo(() => {
-    const lt = lifetimeRef.current;
-    if (lt.totalTrades === 0) return 0;
-    return (lt.wins / lt.totalTrades) * 100;
-  }, []);
-
   // Random walk price updates to keep the UI lively
   useEffect(() => {
     const id = setInterval(() => {

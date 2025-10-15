@@ -1,18 +1,18 @@
 import { NextResponse } from 'next/server';
-import type { NextRequest } from 'next/server';
+// import type { NextRequest } from 'next/server';
 
 // Added banned countries list and codes
-const bannedCountries: Record<string, string> = {
-  US: 'United States',
-  VI: 'U.S. Virgin Islands', // United States Territory
-};
+// const bannedCountries: Record<string, string> = {
+//   US: 'United States',
+//   VI: 'U.S. Virgin Islands', // United States Territory
+// };
 
 // const bannedCountryCodes = Object.keys(bannedCountries);
 
-export function middleware(request: NextRequest) {
+export function middleware() {
   // Geoblocking logic
-  const country = request.headers.get('x-vercel-ip-country') ?? false;
-  const isDev = process.env.NODE_ENV === 'development';
+  // const country = request.headers.get('x-vercel-ip-country') ?? false;
+  // const isDev = process.env.NODE_ENV === 'development';
 
   // If the request is NOT for the /blocked page, and user is from a banned country (and not in dev mode)
   // if (

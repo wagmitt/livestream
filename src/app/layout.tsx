@@ -4,7 +4,7 @@ import './globals.css';
 import { Providers } from '@/components/Providers';
 import dynamic from 'next/dynamic';
 import { Toaster } from '@/components/ui/toaster';
-import Footer from '@/components/Footer';
+// import Footer from '@/components/Footer';
 import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 import { Suspense } from 'react';
