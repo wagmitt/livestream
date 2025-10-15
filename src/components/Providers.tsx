@@ -32,13 +32,9 @@ export function Providers({ children }: PropsWithChildren) {
         }}
       >
         <UserDataProvider>
-          <KofiDataProvider>
-            <TooltipProvider>
-              <GoblinFiProvider>
-                <StakingProvider>{children}</StakingProvider>
-              </GoblinFiProvider>
-            </TooltipProvider>
-          </KofiDataProvider>
+          <TooltipProvider>
+            <StakingProvider>{children}</StakingProvider>
+          </TooltipProvider>
         </UserDataProvider>
       </AptosWalletAdapterProvider>
     </QueryClientProvider>
