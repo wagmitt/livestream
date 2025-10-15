@@ -7,7 +7,7 @@ const bannedCountries: Record<string, string> = {
   VI: 'U.S. Virgin Islands', // United States Territory
 };
 
-const bannedCountryCodes = Object.keys(bannedCountries);
+// const bannedCountryCodes = Object.keys(bannedCountries);
 
 export function middleware(request: NextRequest) {
   // Geoblocking logic
@@ -15,16 +15,16 @@ export function middleware(request: NextRequest) {
   const isDev = process.env.NODE_ENV === 'development';
 
   // If the request is NOT for the /blocked page, and user is from a banned country (and not in dev mode)
-  if (
-    request.nextUrl.pathname !== '/blocked' &&
-    !isDev &&
-    country &&
-    bannedCountryCodes.includes(country as string)
-  ) {
-    const url = request.nextUrl.clone();
-    url.pathname = '/blocked';
-    return NextResponse.redirect(url); // Redirect and exit middleware
-  }
+  // if (
+  //   request.nextUrl.pathname !== '/blocked' &&
+  //   !isDev &&
+  //   country &&
+  //   bannedCountryCodes.includes(country as string)
+  // ) {
+  //   const url = request.nextUrl.clone();
+  //   url.pathname = '/blocked';
+  //   return NextResponse.redirect(url); // Redirect and exit middleware
+  // }
 
   // If not redirected by geoblocking, proceed with normal flow and apply security headers
   const response = NextResponse.next();
